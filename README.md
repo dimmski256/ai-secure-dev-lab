@@ -1,1 +1,1 @@
-# ai-secure-dev-lab
+This is a personal learning lab, not production work.
